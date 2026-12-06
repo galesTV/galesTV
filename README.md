@@ -100,7 +100,7 @@ I am a **Back-end Developer** focused on software architecture, databases, and b
   <a href="mailto:gaelleiteguzman@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="email logo" />
   </a>
-  <a href="https://gaelguzman.vercel.app/" target="_blank">
+  <a href="https://gaelguzman.dev" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-111112?style=for-the-badge&logo=vercel&logoColor=white" height="35" alt="instagram logo" />
   </a>
 </div>
